@@ -111,11 +111,11 @@ The launchers set a few workarounds. Every one is **overridable**: set the varia
 | `dlopen(): error loading libfuse.so.2` | You have an old AppImage from elsewhere; use a release from this repo, or add `--appimage-extract-and-run`. |
 | Crash with odd locales | `LC_ALL=C` is forced by default; `ANYCUBIC_KEEP_LOCALE=1` disables that. |
 
-Still stuck? [Open an issue](../../issues/new/choose) and include the terminal output (Flatpak: `flatpak run io.github.minetech13.AnycubicSlicer`). Problems with the slicer itself (slicing, printer connection, UI) belong with [Anycubic](https://www.anycubic.com/pages/anycubic-slicer-next); this repo only handles packaging and launching.
+Questions or setup help? Ask in [Discussions](../../discussions). Found a bug? [Open an issue](../../issues/new/choose) and include the terminal output (Flatpak: `flatpak run io.github.minetech13.AnycubicSlicer`). Problems with the slicer itself (slicing, printer connection, UI) belong with [Anycubic](https://www.anycubic.com/pages/anycubic-slicer-next); this repo only handles packaging and launching.
 
 ## Contributing
 
-Bug reports, distro-specific fixes and test results are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). If this saved you time, a star helps other Linux users find it.
+Bug reports, distro-specific fixes and test results are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Questions and "works on my distro" reports fit best in [Discussions](../../discussions). If this saved you time, a star helps other Linux users find it, and you can [sponsor the project](https://github.com/sponsors/MineTech13) to help keep the builds running.
 
 **Flathub?** Not at the moment. Flathub needs a manual submission and review, and the app ships Anycubic's prebuilt binaries instead of being built from source. The app ID is already one Flathub would accept. The self-hosted repo above gives the same `flatpak update` experience.
 

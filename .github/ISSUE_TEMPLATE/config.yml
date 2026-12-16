@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Questions & help
+    url: https://github.com/MineTech13/anycubic-slicer-next/discussions
+    about: Ask how to install or configure something, share what works on your distro, or show your setup.
   - name: Problem with the slicer itself (slicing, printers, UI)
     url: https://www.anycubic.com/pages/anycubic-slicer-next
     about: This repo only packages Anycubic's official release. Slicer bugs belong with Anycubic.
