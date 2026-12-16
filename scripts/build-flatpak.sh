@@ -60,7 +60,7 @@ render_sources() {
   if [ -n "$extra" ]; then echo "$extra" >>"$dir/$id.desktop"; fi
   # @VERSION@ stays: it is filled in from the package during the Flatpak build.
   sed -e "s|@APP_ID@|$id|g" -e "s|@DATE@|$(date -u +%Y-%m-%d)|g" -e "s|@DESKTOP_ID@|$id.desktop|g" \
-    -e "s|@FORMAT@|Flatpak|g" "$ROOT/packaging/appdata.xml.in" >"$dir/$id.metainfo.xml.in"
+    -e "s|@FORMAT@|Flatpak|g" -e "s|@GH_REPO@|$GH_REPO|g" "$ROOT/packaging/appdata.xml.in" >"$dir/$id.metainfo.xml.in"
 }
 
 # build_app MANIFEST BUILD_DIR REPO [extra flatpak-builder args...]

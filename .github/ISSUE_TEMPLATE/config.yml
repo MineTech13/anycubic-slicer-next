@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with the slicer itself (slicing, printers, UI)
+    url: https://www.anycubic.com/pages/anycubic-slicer-next
+    about: This repo only packages Anycubic's official release. Slicer bugs belong with Anycubic.
+  - name: Troubleshooting guide
+    url: https://github.com/MineTech13/anycubic-slicer-next#troubleshooting
+    about: Blank windows, no 3D view, missing libraries and other known launch issues.

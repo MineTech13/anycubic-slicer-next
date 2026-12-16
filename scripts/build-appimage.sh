@@ -19,6 +19,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT_DIR="$(realpath -m "${OUT_DIR:-$ROOT/dist}")"
 WORK_DIR="$(realpath -m "${WORK_DIR:-$ROOT/build}")"
 UPDATE_REPO="${UPDATE_REPO:-${GITHUB_REPOSITORY:-}}"
+GH_REPO="${GITHUB_REPOSITORY:-MineTech13/anycubic-slicer-next}" # linked from the AppStream metadata
 ARCH=x86_64
 APP_NAME=AnycubicSlicer # file name prefix of the AppImage (the zsync update pattern relies on it)
 # shellcheck source=packaging/app.env
@@ -136,7 +137,7 @@ ln -s "$APP_ID.png" "$APPDIR/.DirIcon"
 
 mkdir -p "$APPDIR/usr/share/metainfo"
 sed -e "s|@VERSION@|$APP_VERSION|g" -e "s|@DATE@|$(date -u +%Y-%m-%d)|g" -e "s|@APP_ID@|$APP_ID|g" \
-  -e "s|@DESKTOP_ID@|$APP_ID.desktop|g" -e "s|@FORMAT@|AppImage|g" \
+  -e "s|@DESKTOP_ID@|$APP_ID.desktop|g" -e "s|@FORMAT@|AppImage|g" -e "s|@GH_REPO@|$GH_REPO|g" \
   "$ROOT/packaging/appdata.xml.in" >"$APPDIR/usr/share/metainfo/$APP_ID.appdata.xml"
 echo "$APP_VERSION" >"$APPDIR/VERSION"
 

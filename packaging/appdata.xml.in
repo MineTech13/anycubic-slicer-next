@@ -14,6 +14,10 @@
   </description>
   <launchable type="desktop-id">@DESKTOP_ID@</launchable>
   <url type="homepage">https://www.anycubic.com/pages/anycubic-slicer-next</url>
+  <url type="bugtracker">https://github.com/@GH_REPO@/issues</url>
+  <url type="vcs-browser">https://github.com/@GH_REPO@</url>
+  <url type="help">https://github.com/@GH_REPO@#troubleshooting</url>
+  <content_rating type="oars-1.1"/>
   <releases>
     <release version="@VERSION@" date="@DATE@"/>
   </releases>
