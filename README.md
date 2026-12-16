@@ -1,6 +1,13 @@
-# Anycubic Slicer Next — AppImage & Flatpak
+# Anycubic Slicer Next for Linux — Flatpak & AppImage
 
-Unofficial, **fully automated** AppImage and Flatpak builds of [Anycubic Slicer Next](https://www.anycubic.com/pages/anycubic-slicer-next) for Linux, repackaged from Anycubic's official Ubuntu 24.04 `.deb`.
+[![Latest release](https://img.shields.io/github/v/release/MineTech13/anycubic-slicer-next?label=latest&color=1d5cff)](../../releases/latest)
+[![CI](https://github.com/MineTech13/anycubic-slicer-next/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![Downloads](https://img.shields.io/github/downloads/MineTech13/anycubic-slicer-next/total?color=1d5cff)](../../releases)
+[![License: MIT](https://img.shields.io/badge/scripts-MIT-green)](LICENSE)
+
+Run **Anycubic Slicer Next** on Linux with a one-line Flatpak install or a single-file AppImage. These are unofficial, **fully automated** builds, repackaged from Anycubic's official Ubuntu 24.04 `.deb`. New Anycubic releases are picked up, checksum-verified, smoke-tested and published automatically, usually within hours. Works on Ubuntu, Fedora, Debian, Arch and derivatives (the Flatpak also runs on older distros).
+
+<!-- TODO: add a screenshot here, e.g. ![Anycubic Slicer Next running on Linux](docs/screenshot.png) -->
 
 ## Install
 
@@ -104,7 +111,11 @@ The launchers set a few workarounds. Every one is **overridable**: set the varia
 | `dlopen(): error loading libfuse.so.2` | You have an old AppImage from elsewhere; use a release from this repo, or add `--appimage-extract-and-run`. |
 | Crash with odd locales | `LC_ALL=C` is forced by default; `ANYCUBIC_KEEP_LOCALE=1` disables that. |
 
-Please include the terminal output when opening an issue (Flatpak: `flatpak run io.github.minetech13.AnycubicSlicer`).
+Still stuck? [Open an issue](../../issues/new/choose) and include the terminal output (Flatpak: `flatpak run io.github.minetech13.AnycubicSlicer`). Problems with the slicer itself (slicing, printer connection, UI) belong with [Anycubic](https://www.anycubic.com/pages/anycubic-slicer-next); this repo only handles packaging and launching.
+
+## Contributing
+
+Bug reports, distro-specific fixes and test results are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). If this saved you time, a star helps other Linux users find it.
 
 **Flathub?** Not at the moment. Flathub needs a manual submission and review, and the app ships Anycubic's prebuilt binaries instead of being built from source. The app ID is already one Flathub would accept. The self-hosted repo above gives the same `flatpak update` experience.
 
@@ -114,4 +125,4 @@ Based on the manual work of [develonrails/anycubic-slicer-next](https://github.c
 
 ## Disclaimer
 
-Not affiliated with or endorsed by Anycubic. Both formats use the app ID `io.github.minetech13.AnycubicSlicer` (set in [`packaging/app.env`](packaging/app.env)) to make clear this is a community build. Anycubic Slicer Next is © Anycubic; the scripts in this repository are MIT licensed (see [LICENSE](LICENSE)).
+Not affiliated with or endorsed by Anycubic. Both formats use the app ID `io.github.minetech13.AnycubicSlicer` (set in [`packaging/app.env`](packaging/app.env)) to make clear this is a community build. Anycubic Slicer Next is © Anycubic; the scripts and packaging files in this repository are MIT licensed (see [LICENSE](LICENSE)). The slicer itself is distributed by Anycubic under its own license (AGPL-3.0, see `LICENSE.txt` inside the AppImage).

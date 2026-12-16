@@ -1,0 +1,55 @@
+name: Bug report
+description: The Flatpak or AppImage doesn't install, launch or run correctly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [troubleshooting table](https://github.com/MineTech13/anycubic-slicer-next#troubleshooting) first.
+        Issues with slicing or printers themselves are Anycubic's to fix; this repo only covers packaging.
+  - type: dropdown
+    id: format
+    attributes:
+      label: Package format
+      options: [Flatpak, AppImage]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag (e.g. v2.0.0.7)
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distro and desktop
+      description: e.g. Fedora 41 GNOME, Arch KDE Plasma
+    validations:
+      required: true
+  - type: dropdown
+    id: session
+    attributes:
+      label: Session type
+      options: [Wayland, X11, Not sure]
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU and driver
+      description: e.g. NVIDIA RTX 3060 / 560.35, AMD RX 6700 / Mesa 24.2
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Terminal output
+      description: |
+        Flatpak: `flatpak run io.github.minetech13.AnycubicSlicer`
+        AppImage: run it from a terminal.
+      render: shell
